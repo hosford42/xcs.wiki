@@ -1,0 +1,1 @@
+The XCS algorithm was first set forth by Stewart Wilson, as a modification the original Learning Classifier System invented by John Holland.
